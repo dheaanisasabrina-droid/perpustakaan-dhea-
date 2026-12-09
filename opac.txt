@@ -1,0 +1,121 @@
+
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OPAC - Perpustakaan Kota Padang</title>
+<style>
+* {box-sizing:border-box}
+body {
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#fff7ed;
+    color:#333;
+}
+nav {
+    background:#4b1008;
+    padding:20px;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+nav a {
+    color:#f5c400;
+    text-decoration:none;
+    font-weight:bold;
+}
+nav a:hover {color:white}
+.container {
+    max-width:850px;
+    margin:55px auto;
+    padding:25px;
+    text-align:center;
+}
+.search-box {
+    background:white;
+    padding:35px 20px;
+    border-radius:15px;
+    box-shadow:0 3px 12px #0002;
+}
+h1 {color:#4b1008}
+.search-box p {line-height:1.7}
+.search-box a {
+    display:inline-block;
+    background:#4b1008;
+    color:white;
+    text-decoration:none;
+    padding:15px 25px;
+    border-radius:8px;
+    font-weight:bold;
+    margin:15px 5px;
+}
+.search-box a:hover {background:#8b3523}
+.info {
+    text-align:left;
+    margin-top:30px;
+    background:#f1dfc8;
+    padding:20px;
+    border-radius:10px;
+    line-height:1.8;
+}
+footer {
+    background:#4b1008;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:60px;
+}
+</style>
+</head>
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="tentang.html">Profil</a>
+<a href="layanan.html">Layanan</a>
+<a href="opac.html">OPAC</a>
+<a href="kontak.html">Kontak</a>
+</nav>
+
+<div class="container">
+<div class="search-box">
+<h1>OPAC Perpustakaan Kota Padang</h1>
+
+<p>
+Online Public Access Catalog (OPAC) merupakan fasilitas
+penelusuran katalog koleksi perpustakaan secara online.
+Melalui OPAC, pengunjung dapat mencari informasi buku
+dan koleksi yang tersedia di Perpustakaan Umum Kota Padang.
+</p>
+
+<h3>Temukan Koleksi Buku yang Kamu Butuhkan</h3>
+
+<a href="https://inlislite.pdg.web.id/opac/"
+target="_blank">
+🔍 BUKA KATALOG OPAC RESMI
+</a>
+
+<div class="info">
+<h3>Petunjuk Penggunaan OPAC</h3>
+<ol>
+<li>Klik tombol Buka Katalog OPAC Resmi.</li>
+<li>Masukkan kata kunci pencarian buku.</li>
+<li>Pilih ruas pencarian, misalnya judul atau pengarang.</li>
+<li>Pilih jenis koleksi jika diperlukan.</li>
+<li>Klik tombol Cari.</li>
+<li>Lihat hasil pencarian untuk menemukan koleksi yang dibutuhkan.</li>
+</ol>
+</div>
+</div>
+</div>
+
+<footer>
+<p>© 2026 Perpustakaan Digital Kota Padang</p>
+<p>Temukan Informasi dan Koleksi Buku dengan Mudah</p>
+</footer>
+
+</body>
+</html>

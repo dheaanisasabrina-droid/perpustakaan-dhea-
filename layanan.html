@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Layanan - Perpustakaan Kota Padang</title>
+<style>
+* {box-sizing:border-box}
+body {
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#fff7ed;
+    color:#333;
+}
+nav {
+    background:#4b1008;
+    padding:20px;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+nav a {
+    color:#f5c400;
+    text-decoration:none;
+    font-weight:bold;
+}
+nav a:hover {color:white}
+header {
+    text-align:center;
+    padding:45px 15px;
+    background:#f1dfc8;
+}
+header h1 {color:#4b1008}
+.container {
+    max-width:1100px;
+    margin:35px auto;
+    padding:15px;
+}
+.cards {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:20px;
+}
+.card {
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 3px 10px #0002;
+    border-top:5px solid #4b1008;
+}
+.card h3 {color:#681c10}
+.card p {line-height:1.7}
+.card a, .btn {
+    display:inline-block;
+    background:#4b1008;
+    color:white;
+    padding:11px 16px;
+    border-radius:6px;
+    text-decoration:none;
+    margin-top:10px;
+}
+footer {
+    background:#4b1008;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+</head>
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="tentang.html">Profil</a>
+<a href="layanan.html">Layanan</a>
+<a href="opac.html">OPAC</a>
+<a href="kontak.html">Kontak</a>
+</nav>
+
+<header>
+<h1>Layanan Perpustakaan Kota Padang</h1>
+<p>Melayani kebutuhan informasi dan meningkatkan budaya baca masyarakat.</p>
+</header>
+
+<div class="container">
+<h2>Jenis Layanan Perpustakaan</h2>
+<div class="cards">
+
+<div class="card">
+<h3>📚 Layanan Sirkulasi</h3>
+<p>Layanan peminjaman dan pengembalian buku bagi anggota perpustakaan sesuai ketentuan yang berlaku.</p>
+</div>
+
+<div class="card">
+<h3>📖 Layanan Referensi</h3>
+<p>Layanan bantuan kepada pemustaka dalam menemukan sumber informasi dan bahan referensi untuk kebutuhan belajar maupun penelitian.</p>
+</div>
+
+<div class="card">
+<h3>💻 Layanan OPAC</h3>
+<p>Fasilitas penelusuran katalog online untuk mencari informasi koleksi buku berdasarkan judul, pengarang, maupun kata kunci.</p>
+<a href="opac.html">Buka OPAC</a>
+</div>
+
+<div class="card">
+<h3>🌐 Layanan Digital</h3>
+<p>Akses terhadap sumber informasi digital melalui fasilitas perpustakaan digital dan layanan literasi berbasis teknologi.</p>
+<a href="https://dispusip.padang.go.id/" target="_blank">Kunjungi Website Resmi</a>
+</div>
+
+<div class="card">
+<h3>🚌 Perpustakaan Keliling</h3>
+<p>Layanan perpustakaan yang menjangkau masyarakat di berbagai wilayah untuk memperluas akses terhadap bahan bacaan.</p>
+</div>
+
+<div class="card">
+<h3>👥 Layanan Keanggotaan</h3>
+<p>Layanan pendaftaran anggota untuk memperoleh akses terhadap fasilitas dan layanan perpustakaan.</p>
+<a href="https://inlislite.pdg.web.id/" target="_blank">Informasi Anggota</a>
+</div>
+
+</div>
+</div>
+
+<footer>
+<p>© 2026 Perpustakaan Digital Kota Padang</p>
+<p>Literasi, Informasi dan Pengetahuan untuk Semua</p>
+</footer>
+
+</body>
+</html>

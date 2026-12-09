@@ -1,0 +1,482 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Profil - Perpustakaan Digital Kota Padang</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff7ed;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* MENU NAVIGASI */
+nav {
+    background: #4b1008;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: #f5c400;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* HEADER */
+header {
+    background: #f1dfc8;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    color: #4b1008;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+/* KONTEN */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.section {
+    background: white;
+    padding: 28px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #0002;
+}
+
+.section h2 {
+    color: #681c10;
+    border-bottom: 3px solid #e5b800;
+    padding-bottom: 10px;
+    margin-bottom: 18px;
+}
+
+.section p {
+    text-align: justify;
+    margin-bottom: 12px;
+}
+
+/* VISI MISI */
+.visi {
+    background: #4b1008;
+    color: white;
+}
+
+.visi h2 {
+    color: #f5c400;
+    border-color: #f5c400;
+}
+
+.misi-list {
+    padding-left: 25px;
+}
+
+.misi-list li {
+    margin-bottom: 12px;
+}
+
+/* KARTU INFORMASI */
+.cards {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #fff7ed;
+    padding: 22px;
+    border-radius: 10px;
+    border-left: 5px solid #4b1008;
+}
+
+.card h3 {
+    color: #681c10;
+    margin-bottom: 10px;
+}
+
+/* STRUKTUR */
+.struktur {
+    text-align: center;
+}
+
+.struktur-box {
+    background: #f1dfc8;
+    border: 2px solid #681c10;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 12px auto;
+    max-width: 450px;
+    font-weight: bold;
+    color: #4b1008;
+}
+
+.struktur-box.sub {
+    max-width: 850px;
+    background: #fff7ed;
+}
+
+/* TOMBOL */
+.btn {
+    display: inline-block;
+    background: #4b1008;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    margin-top: 12px;
+}
+
+.btn:hover {
+    background: #8b3523;
+}
+
+/* FOOTER */
+footer {
+    background: #4b1008;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 600px) {
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .section {
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENU -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="tentang.html">Profil</a>
+    <a href="layanan.html">Layanan</a>
+    <a href="opac.html">OPAC</a>
+    <a href="kontak.html">Kontak</a>
+</nav>
+
+<!-- JUDUL -->
+<header>
+    <h1>Profil Perpustakaan Kota Padang</h1>
+    <p>Mengenal lebih dekat Dinas Perpustakaan dan Kearsipan Kota Padang</p>
+</header>
+
+<div class="container">
+
+<!-- GAMBARAN UMUM -->
+<div class="section">
+    <h2>Gambaran Umum Perpustakaan</h2>
+
+    <p>
+    Dinas Perpustakaan dan Kearsipan Kota Padang merupakan
+    salah satu perangkat daerah Pemerintah Kota Padang yang
+    melaksanakan urusan pemerintahan di bidang perpustakaan
+    dan kearsipan.
+    </p>
+
+    <p>
+    Instansi ini memiliki peran penting dalam menyediakan
+    akses informasi, mengembangkan koleksi bahan pustaka,
+    meningkatkan budaya baca, serta memberikan pelayanan
+    kepada masyarakat. Perpustakaan menjadi tempat bagi
+    masyarakat untuk memperoleh pengetahuan, belajar,
+    melakukan penelitian, dan mengembangkan kemampuan diri.
+    </p>
+
+    <p>
+    Melalui pengembangan layanan konvensional dan digital,
+    Dinas Perpustakaan dan Kearsipan Kota Padang berupaya
+    memberikan kemudahan bagi masyarakat dalam memperoleh
+    informasi dan memanfaatkan sumber pengetahuan.
+    </p>
+</div>
+
+<!-- SEJARAH -->
+<div class="section">
+    <h2>Sejarah Perpustakaan</h2>
+
+    <p>
+    Dinas Perpustakaan dan Kearsipan Kota Padang merupakan
+    perangkat daerah yang menjalankan urusan pemerintahan
+    di bidang perpustakaan dan kearsipan. Pembentukan dan
+    susunan perangkat daerah Kota Padang diatur dalam
+    Peraturan Daerah Kota Padang Nomor 6 Tahun 2016.
+    </p>
+
+    <p>
+    Dalam perkembangannya, penyelenggaraan perpustakaan
+    terus diarahkan pada peningkatan kualitas pelayanan,
+    pengembangan koleksi, pembinaan perpustakaan, dan
+    pemanfaatan teknologi informasi. Hal tersebut dilakukan
+    untuk memperluas akses masyarakat terhadap sumber
+    informasi dan meningkatkan budaya literasi di Kota Padang.
+    </p>
+
+    <p>
+    Perpustakaan juga terus mengembangkan layanan digital
+    agar masyarakat dapat memperoleh informasi dengan
+    lebih mudah dan sesuai dengan perkembangan teknologi.
+    </p>
+</div>
+
+<!-- TUGAS DAN FUNGSI -->
+<div class="section">
+    <h2>Tugas Pokok dan Fungsi</h2>
+
+    <p>
+    Dinas Perpustakaan dan Kearsipan Kota Padang mempunyai
+    tugas membantu Wali Kota dalam melaksanakan urusan
+    pemerintahan bidang perpustakaan dan kearsipan serta
+    tugas pembantuan yang diberikan kepada daerah.
+    </p>
+
+    <h3>Fungsi Perpustakaan</h3>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>📚 Pengembangan Koleksi</h3>
+            <p>
+            Mengembangkan, mengolah, dan memelihara
+            koleksi bahan pustaka untuk memenuhi
+            kebutuhan informasi masyarakat.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📖 Pelayanan Pemustaka</h3>
+            <p>
+            Menyelenggarakan layanan perpustakaan
+            untuk membantu masyarakat memperoleh
+            informasi dan bahan bacaan.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💻 Teknologi Informasi</h3>
+            <p>
+            Mengembangkan otomasi perpustakaan,
+            katalog online, dan layanan berbasis
+            teknologi digital.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🌱 Pembinaan Literasi</h3>
+            <p>
+            Mendorong peningkatan minat baca,
+            budaya literasi, dan kegiatan edukasi
+            bagi masyarakat.
+            </p>
+        </div>
+
+    </div>
+</div>
+
+<!-- VISI MISI -->
+<div class="section visi">
+    <h2>Visi Instansi</h2>
+
+    <p>
+    Menuju Kota Maju dan Sejahtera melalui pengembangan
+    potensi daerah untuk mewujudkan Kota Padang sebagai
+    Kota Pintar (Smart City) dan Kota Sehat yang
+    berlandaskan agama dan budaya.
+    </p>
+
+    <h2>Misi Instansi</h2>
+
+    <ol class="misi-list">
+        <li>
+        Menguatkan tata kelola pemerintahan yang
+        berintegritas, responsif, inovatif, dan partisipatif.
+        </li>
+
+        <li>
+        Menguatkan pencapaian indikator Kota Pintar
+        dan Kota Sehat.
+        </li>
+
+        <li>
+        Menguatkan masyarakat yang beragama dan
+        berbudaya melalui pendidikan karakter.
+        </li>
+
+        <li>
+        Mendorong terbukanya lapangan pekerjaan.
+        </li>
+
+        <li>
+        Mewujudkan pembangunan dan merevitalisasi
+        sarana dan prasarana umum yang hijau dan berkualitas.
+        </li>
+
+        <li>
+        Menguatkan jaringan ketahanan bencana.
+        </li>
+
+        <li>
+        Mengembangkan perekonomian masyarakat yang
+        adaptif dan kondusif melalui sektor perdagangan
+        dan jasa.
+        </li>
+
+        <li>
+        Menggerakkan potensi kota untuk terwujudnya
+        industri kreatif dan pariwisata berkelanjutan.
+        </li>
+    </ol>
+</div>
+
+<!-- STRUKTUR ORGANISASI -->
+<div class="section struktur">
+    <h2>Struktur Organisasi</h2>
+
+    <p>
+    Struktur organisasi Dinas Perpustakaan dan Kearsipan
+    Kota Padang terdiri atas unsur pimpinan, sekretariat,
+    dan bidang-bidang yang menjalankan tugas sesuai
+    dengan fungsi masing-masing.
+    </p>
+
+    <div class="struktur-box">
+        KEPALA DINAS
+    </div>
+
+    <div class="struktur-box">
+        SEKRETARIAT
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Bidang Perpustakaan</h3>
+            <p>
+            Melaksanakan urusan pengembangan
+            dan pelayanan perpustakaan.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Bidang Kearsipan</h3>
+            <p>
+            Melaksanakan pengelolaan dan
+            pelestarian arsip daerah.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Bidang Pembinaan</h3>
+            <p>
+            Melaksanakan pembinaan dan
+            pengembangan perpustakaan.
+            </p>
+        </div>
+
+    </div>
+
+    <a class="btn"
+       href="https://dispusip.padang.go.id/profil/tentang-kami"
+       target="_blank">
+       Lihat Profil Resmi
+    </a>
+</div>
+
+<!-- ALAMAT -->
+<div class="section">
+    <h2>Lokasi Perpustakaan</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>📍 Alamat</h3>
+            <p>
+            Jl. Bagindo Aziz Chan No. 2,
+            Alang Laweh, Kecamatan Padang Selatan,
+            Kota Padang, Sumatera Barat 25133.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📞 Telepon</h3>
+            <p>(0751) 8950251</p>
+        </div>
+
+        <div class="card">
+            <h3>✉️ Email</h3>
+            <p>dns.perpustakaan.kearsipan.pdg@gmail.com</p>
+        </div>
+
+    </div>
+
+    <a class="btn"
+       href="https://dispusip.padang.go.id/"
+       target="_blank">
+       Kunjungi Website Resmi
+    </a>
+</div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <h3>Perpustakaan Digital Kota Padang</h3>
+    <p>Literasi, Informasi, dan Pengetahuan untuk Semua</p>
+    <p>© 2026 Perpustakaan Digital Kota Padang</p>
+</footer>
+
+</body>
+</html>
